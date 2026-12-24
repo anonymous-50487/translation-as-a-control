@@ -1,0 +1,17 @@
+language,de,de,en,en,fr,fr
+set,main,test-150,main,test-150,main,test-150
+annotator,,,,,,
+Expert 1,0,150,0,0,0,0
+Expert 2,0,150,0,0,0,0
+Expert 3,0,150,0,35,0,0
+Expert 4,0,0,0,0,0,44
+Generic Annotator,11402,0,5354,99,2539,140
+Student Assistant 1,0,150,0,0,0,0
+Student Assistant 2,0,150,0,0,0,0
+Student Assistant 4,0,0,301,150,0,75
+Student Assistant 5,0,0,147,43,0,75
+Student Assistant 6,0,0,26,0,0,0
+Student Assistant 7,0,0,62,5,0,0
+Student Assistant 8,0,0,38,2,0,0
+Student Assistant 9,0,0,62,1,0,0
+Student Assistant 10,0,0,0,0,170,10

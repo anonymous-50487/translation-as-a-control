@@ -1,0 +1,32 @@
+\begin{tabular}{lrrrrrr}
+\toprule
+ & paired examples & macro F1 difference (pp) & 95\% CI lower (pp) & 95\% CI upper (pp) & p value & significant (p < 0.05) \\
+model &  &  &  &  &  &  \\
+\midrule
+anthropic-haiku-4-5 & 150 & -0.1299 & -4.9104 & 4.7126 & 0.9894 & False \\
+cohere-111b-instruct & 150 & -3.0508 & -7.5881 & 1.1719 & 0.1508 & False \\
+llama-1b-ft-de & 150 & 0.8180 & -4.5464 & 6.2330 & 0.7696 & False \\
+llama-1b-ft-de+fr & 150 & -1.2966 & -9.5916 & 7.2481 & 0.7714 & False \\
+llama-1b-ft-en+fr & 150 & -4.9730 & -11.4650 & 1.5055 & 0.1350 & False \\
+llama-1b-ft-fr & 150 & 4.4139 & -2.0106 & 11.1158 & 0.1820 & False \\
+llama-1b-ft-multi & 150 & -5.9011 & -12.7246 & 0.9724 & 0.0964 & False \\
+llama-70b-instruct & 150 & 2.1317 & -2.8428 & 7.4604 & 0.4128 & False \\
+llama-8b-ft-de & 150 & -2.2688 & -8.4279 & 3.9825 & 0.4788 & False \\
+llama-8b-ft-de+fr & 150 & -4.0911 & -12.4602 & 4.3982 & 0.3376 & False \\
+llama-8b-ft-en+fr & 150 & -2.7192 & -8.1803 & 2.6555 & 0.3136 & False \\
+llama-8b-ft-fr & 150 & -6.5545 & -12.0296 & -1.3339 & 0.0142 & True \\
+llama-8b-ft-multi & 150 & -0.6241 & -9.6579 & 8.5372 & 0.8878 & False \\
+mmbert-ft-de & 150 & -4.2955 & -12.8566 & 3.6049 & 0.3022 & False \\
+mmbert-ft-de+fr & 150 & -14.1458 & -25.1153 & -3.1774 & 0.0110 & True \\
+mmbert-ft-en+fr & 150 & -10.6344 & -17.6332 & -3.6573 & 0.0026 & True \\
+mmbert-ft-fr & 150 & -6.1041 & -11.4503 & -0.9030 & 0.0212 & True \\
+mmbert-ft-multi & 150 & 3.7139 & -6.5788 & 14.0077 & 0.4772 & False \\
+qwen-14b-instruct & 150 & 2.5118 & -2.9178 & 7.9475 & 0.3624 & False \\
+typesafe-ai-jev & 150 & -0.9250 & -5.1206 & 3.1064 & 0.6768 & False \\
+xlm-roberta-ft-de & 150 & -6.2858 & -13.2199 & 0.4473 & 0.0658 & False \\
+xlm-roberta-ft-de+fr & 150 & -11.3786 & -22.4111 & -0.0023 & 0.0498 & True \\
+xlm-roberta-ft-en+fr & 150 & -8.3378 & -14.3198 & -2.6280 & 0.0036 & True \\
+xlm-roberta-ft-fr & 150 & -4.0596 & -10.0476 & 1.9716 & 0.1794 & False \\
+xlm-roberta-ft-multi & 150 & -13.5879 & -24.4815 & -2.7449 & 0.0166 & True \\
+\bottomrule
+\end{tabular}

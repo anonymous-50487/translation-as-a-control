@@ -1,0 +1,6 @@
+condition,acc. Moralization (≈recall),acc. NVI (≈specificity),macro-F1 (mean of 5)
+de,0.662,0.86,0.763
+de->en,0.605,0.877,0.749
+de->fr,0.643,0.865,0.758
+en,0.548,0.848,0.704
+fr,0.44,0.934,0.673

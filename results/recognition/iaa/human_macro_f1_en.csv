@@ -1,0 +1,5 @@
+annotator,macro_f1,samples_annotated,reference_samples
+Student Assistant 4,0.8288624787775891,150.0,126.0
+Student Assistant 5,0.9327586206896552,43.0,39.0
+Student Assistant 6,0.7575757575757576,99.0,88.0
+Average,0.8397322856810007,,

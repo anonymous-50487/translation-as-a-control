@@ -1,0 +1,474 @@
+{
+ "de->en|mor-Gerichtsurteile-neg-0044|M->N": {
+  "category": "no_change",
+  "evidence": "The translation preserves the relevant wording and modality: “noch ungeregeltere Form” becomes “an even less regulated form,” “warnen” becomes “warned against,” and “wäre dann bedroht” becomes “would then be under threat.” No moral expression or demand is meaningfully changed."
+ },
+ "de->en|mor-Gerichtsurteile-pos-0022|M->N": {
+  "category": "no_change",
+  "evidence": "The moral expression “Moralisch abstoßend” is faithfully translated as “morally repugnant,” and the surrounding statements and implicit criticism of aiding paramilitaries are preserved."
+ },
+ "de->en|mor-Interviews-neg-0173|M->N": {
+  "category": "no_change",
+  "evidence": "No relevant change: German „Wir wollen lieber ... bitten“ is faithfully translated as “We would rather ask ...”; moral/evaluative expressions such as „kriegslüstern“, „Faschismus“ and „selbstkritisch“ are preserved as “warlike,” “fascism” and “self-critically.”"
+ },
+ "de->en|mor-Interviews-pos-0201|M->N": {
+  "category": "no_change",
+  "evidence": "No relevant change: “muß ein Verband handeln” is faithfully translated as “an association must ... act,” and “zum Schutz der Vereine” as “to protect the clubs.”"
+ },
+ "de->en|mor-Kommentare-neg-0050|N->M": {
+  "category": "no_change",
+  "evidence": "The German \"Die Regierung sollte sich jetzt überlegen ... und ihr Beharren auf der Sparpolitik überdenken\" is faithfully translated as \"The government should now consider ... and rethink its insistence on austerity.\" The demand (\"sollte\" / \"should\") and the evaluative context (economic stagnation and unoptimistic signs) are preserved; no relevant translation change explains the differing label."
+ },
+ "de->en|mor-Kommentare-neg-0287|M->N": {
+  "category": "moral_weakened",
+  "evidence": "German „Geltungssucht“ denotes a negatively charged craving for status or recognition, whereas “a desire for prominence” is more neutral. The translation therefore weakens this moral evaluation, while the demand „muss … Gewissheit haben“ remains essentially unchanged."
+ },
+ "de->en|mor-Kommentare-neg-0301|N->M": {
+  "category": "no_change",
+  "evidence": "The translation faithfully preserves the German moral value and demand: “ohne Einwilligung” becomes “without their consent,” and “riskieren eine Bestrafung” becomes “risk punishment.” No relevant moral or modal change is recognizable."
+ },
+ "de->en|mor-Kommentare-neg-0411|M->N": {
+  "category": "no_change",
+  "evidence": "The negative moral term “Missbräuche” is faithfully translated as “abuses,” and the intended demand to prevent them (“wolle man ... verhindern”) remains in “such abuses were to be prevented.”"
+ },
+ "de->en|mor-Kommentare-pos-0218|M->N": {
+  "category": "no_change",
+  "evidence": "The German and English both express the same implicit demand to value or remember democratic self-determination, supported by the positive moral value of democracy and political freedom. No relevant moral, demand, or modality change is recognizable."
+ },
+ "de->en|mor-Kommentare-pos-0242|N->M": {
+  "category": "no_change",
+  "evidence": "The translation preserves the evaluative language ('Scheinlösung' → 'sham solution') and the implicit demand/value connection ('für mehr Chancengleichheit' → 'aimed at greater equality of opportunity'), while retaining the conditional modality ('nur ... wenn' → 'only ... if')."
+ },
+ "de->en|mor-Leserbriefe-neg-0301|N->M": {
+  "category": "no_change",
+  "evidence": "The explicit demand is preserved: German “müssen ... angebracht werden” becomes “must be attached,” and the negative value of danger (“Gefahr” / “danger”) is translated faithfully."
+ },
+ "de->en|mor-Leserbriefe-neg-0357|M->N": {
+  "category": "no_change",
+  "evidence": "The translation faithfully preserves the moralized language: “schweren Eingriff” becomes “severe intrusion,” and “autorit\u000434ren Kirchenregiments” becomes “authoritarian church regime.” The demand-like criticism and its connection to the negative moral evaluation remain unchanged."
+ },
+ "de->en|mor-Leserbriefe-neg-0366|M->N": {
+  "category": "no_change",
+  "evidence": "The concluding demand is preserved: German „weniger Ideologie ... Schulpolitik ... angesagt wäre“ becomes English “what is called for is less ideology and an education policy more focused on the practical success of education.” The moral/evaluative content and its connection to the proposed policy remain equivalent."
+ },
+ "de->en|mor-Plenar-neg-0166|M->N": {
+  "category": "no_change",
+  "evidence": "The translation preserves the relevant moral evaluation and demand: “sehr bedenklich” becomes “highly questionable,” “keine Zustimmung finden” becomes “cannot meet with any approval whatsoever,” and “Man muss ... klar sagen” becomes “This really needs to be stated clearly.” No relevant change is recognisable."
+ },
+ "de->en|mor-Sach-pos-0042|M->N": {
+  "category": "no_change",
+  "evidence": "The translation preserves the relevant moral and demand-related language: “(missionarische) Aufopferung” becomes “(missionary) self-sacrifice,” and “Totalanspruch” becomes “all-encompassing demand.” No relevant weakening, strengthening, or modality change is recognisable."
+ },
+ "de->en|mor-Sach-pos-0053|M->N": {
+  "category": "no_change",
+  "evidence": "The translation preserves the relevant evaluative expressions and implied critique: “nicht schön” → “cannot be a pleasant experience,” “Schlimmerem” → “something worse,” “gedankenlose Banalität” → “thoughtless banality,” and “ökologischere” → “more ecological.” No relevant change in moral expression or demand is recognizable."
+ },
+ "de->en|mor-Wiki-pos-0135|N->M": {
+  "category": "no_change",
+  "evidence": "The translation faithfully preserves the German: “keine polyamore Beziehung” → “not a polyamorous relationship,” “kein echtes Einvernehmen” → “no genuine consent,” and “Punkt” → “Period.” No relevant moral or demand-related change is recognizable."
+ },
+ "de->en|them-Gerichtsurteile-neg-0212|N->M": {
+  "category": "demand_explicit",
+  "evidence": "German: „Zu prüfen sei nun“ is an impersonal reported formulation meaning that the matter is to be examined; English: „The court must now examine“ adds the explicit obligation modal „must“, making the demand more explicit."
+ },
+ "de->en|them-Gerichtsurteile-pos-0126|M->N": {
+  "category": "no_change",
+  "evidence": "The translation preserves the relevant moral evaluations and demands: “Demokratiedefizite” → “democratic deficits,” “kümmerliche Rolle” → “pitiful role,” “unkontrollierte Macht” → “unchecked power,” and “Stärkung der Rechte” → “strengthening ... powers.” No relevant change explains the differing labels."
+ },
+ "de->en|them-Gerichtsurteile-pos-0720|N->M": {
+  "category": "no_change",
+  "evidence": "The translation faithfully preserves both the moral expression “Verbrechen gegen die Menschlichkeit” (“crimes against humanity”) and the modality/demand-like wording “muss ... in Haft” (“must ... remain imprisoned”)."
+ },
+ "de->en|them-Gerichtsurteile-pos-0796|M->N": {
+  "category": "no_change",
+  "evidence": "No relevant change is recognizable: German “verlange” and “Forderung des Grundgesetzes nach der Gleichberechtigung” are faithfully translated as “required” and “the Basic Law’s requirement of equality.”"
+ },
+ "de->en|them-Interviews-neg-0683|N->M": {
+  "category": "no_change",
+  "evidence": "No relevant moral or demand change is recognizable: “üble Person” → “bad person,” “unheilvollen Anwalt” → “sinister lawyer,” “betrügen” → “cheat,” and “wunderschön” → “wonderful” preserve the evaluative content."
+ },
+ "de->en|them-Interviews-neg-0976|M->N": {
+  "category": "no_change",
+  "evidence": "No relevant change: “blöden Uh-Uh-Rufe” is translated as “stupid ‘Uh-Uh’ chants,” and “eine sehr schlechte Mode” as “a very bad trend.” The evaluative language and any implicit condemnation are preserved."
+ },
+ "de->en|them-Interviews-pos-0076|N->M": {
+  "category": "no_change",
+  "evidence": "No relevant change is recognisable: the translation preserves the moralizing language and demands, including “please show mercy” for “Gnade bitte” and “they’d get exactly what they deserve” for “wie sie es dafür verdient hätten.”"
+ },
+ "de->en|them-Kommentare-neg-0124|M->N": {
+  "category": "no_change",
+  "evidence": "The translation preserves the relevant moral expressions and demand: “geistig-moralischen Wende” becomes “spiritual and moral renewal,” and “müssen sämtliche Vergnügungs-Etablissements ... schließen” becomes “all entertainment establishments ... must now close.” No relevant weakening or loss is recognizable."
+ },
+ "de->en|them-Kommentare-pos-0408|N->M": {
+  "category": "no_change",
+  "evidence": "The translation preserves the relevant evaluative and modal content: “friedlichen Sommertagen” → “peaceful summer days,” “gescholtene Justiz” → “judiciary, criticized,” “milderen Licht des Friedens” → “gentler light of peace,” and “neu zu beurteilen sei” → “should be reassessed.” No relevant moral or demand-related change is apparent."
+ },
+ "de->en|them-Kommentare-pos-0783|M->N": {
+  "category": "no_change",
+  "evidence": "The demand “sollten hierzulande ALLE Fußball-Fans die Daumen drücken” is faithfully translated as “ALL football fans in Germany should keep their fingers crossed.” The related exclusion of club loyalties, “darf keine Rolle spielen,” is likewise preserved as “none of that should matter.”"
+ },
+ "de->en|them-Kommentare-pos-0994|M->N": {
+  "category": "no_change",
+  "evidence": "The translation preserves the relevant moral and demand expressions: “unbedingt erstrebenswert” becomes “absolutely desirable,” “unsinnig” becomes “senseless,” and “dürfe ... nicht ... sondern müsse” becomes “should not ... but rather ... must.”"
+ },
+ "de->en|them-Leserbriefe-neg-0110|M->N": {
+  "category": "no_change",
+  "evidence": "The translation preserves the relevant moral expressions and implied criticism: “sich ausbeuten zu lassen” becomes “let themselves be exploited,” and “im Abseits bleiben” becomes “remain sidelined.” No recognizable change in demand or modality explains the labels."
+ },
+ "de->en|them-Leserbriefe-neg-0541|M->N": {
+  "category": "no_change",
+  "evidence": "No relevant change is recognisable: the demand-like phrase “sich selber an ihn halten müssen” is faithfully translated as “should have adhered to it,” while moral expressions such as “politische Doppelmoral” (“political double standards”), “gut” (“sound”), and “Frieden” (“peace”) are preserved."
+ },
+ "de->en|them-Leserbriefe-neg-0643|N->M": {
+  "category": "no_change",
+  "evidence": "The translation preserves the proposal and its modality: “soll ... durchbringen” becomes “let them ... get it implemented,” and “sollte ... gehen” becomes “should ... spend.” No relevant moral expression or demand is added, removed, or materially changed."
+ },
+ "de->en|them-Leserbriefe-neg-0938|N->M": {
+  "category": "no_change",
+  "evidence": "The translation faithfully preserves the evaluative language: German “hemmungslos seiner eigenen Eitelkeit frönt” becomes “shamelessly indulges his own vanity,” and “Fant” becomes “fop.” No relevant change in moral expression or demand is recognizable."
+ },
+ "de->en|them-Leserbriefe-pos-0553|M->N": {
+  "category": "no_change",
+  "evidence": "The translation preserves both the evaluative content ('Klimaschutz eine hohe Priorität' / 'climate protection ... high priority') and the demands ('muss ... hohe Priorität ... haben' / 'must ... be given high priority'; 'ist zu beachten' / 'must be acknowledged'). No relevant change explains the differing labels."
+ },
+ "de->en|them-Plenar-neg-0031|N->M": {
+  "category": "no_change",
+  "evidence": "The translation preserves both the evaluative expression and the demand: “Vorwurf der Unglaubwürdigkeit” becomes “the accusation of lacking credibility,” and “muß man sich ... gefallen lassen” becomes “you must accept.”"
+ },
+ "de->en|them-Plenar-neg-0715|M->N": {
+  "category": "moral_weakened",
+  "evidence": "„soziale Ungerechtigkeit“ is translated as “social inequality.” The moral evaluation in „Ungerechtigkeit“ (injustice) is weakened to the more neutral “inequality,” while the implicit concern/demand is otherwise preserved."
+ },
+ "de->en|them-Plenar-neg-0732|M->N": {
+  "category": "no_change",
+  "evidence": "The accusatory moral expressions are preserved: “spielen ... gegen ... aus” becomes “pitting ... against ...,” and “Geld in den Rachen stecken” becomes “shoveling money down the throats.” No relevant change in the demand or modality is recognizable."
+ },
+ "de->en|them-Plenar-pos-0077|M->N": {
+  "category": "no_change",
+  "evidence": "The translation faithfully preserves the evaluative expressions: German “zum Besten” and “gut” become “money well spent” and “a good thing,” while “übernimmt Verantwortung” becomes “is taking responsibility.” No relevant moral or demand-related change is recognizable."
+ },
+ "de->en|them-Plenar-pos-0308|N->M": {
+  "category": "translation_error",
+  "evidence": "The German phrase „im Rahmen des EU-Stabilitätspaktes“ is rendered with the unexplained Hebrew word „במסגרת“ instead of English „within the framework of“; the moral content and demand otherwise remain essentially unchanged."
+ },
+ "de->en|them-Plenar-pos-0343|N->M": {
+  "category": "no_change",
+  "evidence": "The translation faithfully preserves the German moral evaluations and demands: “verantwortlich damit umgehen” → “deal with them responsibly,” “Panik ist ein schlechter Ratgeber” → “Panic is a poor guide,” and “ein generelles Verbot ... verlangen” → “demand a general ban.” No relevant change is recognizable."
+ },
+ "de->en|them-Plenar-pos-0368|N->M": {
+  "category": "no_change",
+  "evidence": "The translation is faithful: “sicheren Schiffsverkehr” becomes “safe shipping,” “unbefriedigend” becomes “unsatisfactory,” and “notwendige Aufgabe” becomes “necessary task.” No relevant moral expression or demand is added, removed, or strengthened."
+ },
+ "de->en|them-Plenar-pos-0375|N->M": {
+  "category": "moral_strengthened",
+  "evidence": "German \"sozial gestalten\" is translated as \"shape ... in a socially responsible way,\" adding the more explicit moral evaluation \"responsible.\""
+ },
+ "de->en|them-Plenar-pos-0483|M->N": {
+  "category": "no_change",
+  "evidence": "The translation preserves the relevant expressions: “müsste doch wissen” becomes “ought to know,” and “das Fordern und Fördern brauchen” becomes “need both requiring and supporting people.” No clear moral or demand-related change is introduced."
+ },
+ "de->en|them-Plenar-pos-0681|M->N": {
+  "category": "modality_changed",
+  "evidence": "The German modal obligation “was wir in Zukunft leisten müssen” (“what we must accomplish in the future”) is rendered as “what we will need to accomplish,” which is somewhat less direct and changes the modality of the demand."
+ },
+ "de->en|them-Plenar-pos-0712|M->N": {
+  "category": "no_change",
+  "evidence": "No relevant change is recognisable. German “Ihm entgegenzuwirken ist eine klassische Aufgabe” is faithfully translated as “Counteracting it is a classic task,” and “Wenn wir richtig handeln” as “If we act correctly.” The environmental value and any implicit demand are preserved."
+ },
+ "de->en|them-Plenar-pos-0805|M->N": {
+  "category": "no_change",
+  "evidence": "The translation preserves the relevant evaluative expressions, including “schwere Vorwürfe” → “serious accusations,” “Unterstellungen” → “allegations,” and the claim that they “block” a dialogue-based, negotiated solution. No relevant moral or demand-related change is recognisable."
+ },
+ "de->en|them-Sach-neg-0443|M->N": {
+  "category": "no_change",
+  "evidence": "The translation preserves the relevant moral expressions and demand-like warning: German “vor Schluderei und Zerfall warnten” and “Die Kunst in Gefahr – genug der künstlerischen Schluderei” become “warning ... of sloppiness and decline” and “Art in Danger—Enough of Artistic Sloppiness.”"
+ },
+ "de->en|them-Sach-pos-0694|M->N": {
+  "category": "no_change",
+  "evidence": "No relevant change is recognisable: German “Überall soll Ordnung … die Menschen und die Natur beherrschen” is faithfully rendered as “Everywhere, order … are supposed to dominate humans and nature,” preserving the modality and evaluative content."
+ },
+ "de->en|them-Sach-pos-0808|M->N": {
+  "category": "no_change",
+  "evidence": "The translation faithfully preserves the relevant moral expressions and implicit demands: „Recht auf ihr eigenes Leben“ becomes “a right to her own life,” „Beziehungen kaputt“ becomes “ruin relationships,” and „keiner durfte seine Empfindungen äußern“ becomes “no one was allowed to express their feelings.”"
+ },
+ "de->fr|mor-Gerichtsurteile-neg-0044|M->N": {
+  "category": "no_change",
+  "evidence": "Keine relevante Änderung erkennbar: „noch ungeregeltere Form ... vor der Gewerkschafter seit Langem warnen“ wird sinngemäß als „une forme ... moins réglementée ... contre laquelle les syndicalistes mettent en garde“ übersetzt; auch „wäre dann bedroht“ entspricht „serait alors menacé“."
+ },
+ "de->fr|mor-Gerichtsurteile-pos-0088|M->N": {
+  "category": "no_change",
+  "evidence": "Keine relevante Änderung erkennbar: „innerfamiliären Solidarität“ wird als „solidarité familiale“ und „Unterhaltspflicht“ als „obligation alimentaire“ sinngemäß beibehalten; auch die übrigen normativen und modalen Aussagen sind weitgehend faithful übersetzt."
+ },
+ "de->fr|mor-Interviews-neg-0082|M->N": {
+  "category": "no_change",
+  "evidence": "Die Modalität und Forderungen bleiben erhalten: „sollten die Beiträge sinken“ wird zu „les cotisations devraient baisser“, und „Wir dürfen nicht ... vernachlässigen“ zu „Nous ne devons pas négliger ...“. Keine relevante Abschwächung oder Verstärkung der moralischen Ausdrücke ist erkennbar."
+ },
+ "de->fr|mor-Interviews-neg-0091|N->M": {
+  "category": "no_change",
+  "evidence": "La traduction conserve les mêmes évaluations et la même orientation : « sehr positiv » devient « très positif », « zur Vermeidung von Gerichtsverfahren » devient « afin d’éviter les procédures judiciaires », et l’idée d’éviter l’escalade des conflits est également maintenue. Aucun changement pertinent de moralité ou de demande n’est reconnaissable."
+ },
+ "de->fr|mor-Interviews-neg-0173|M->N": {
+  "category": "no_change",
+  "evidence": "The translation preserves both the evaluative language (\"kriegslüstern\" → \"belliqueux\", \"Faschismus\" → \"fascisme\", \"selbstkritisch\" → \"avec un regard critique sur nous-mêmes\") and the request (\"Wir wollen lieber ... bitten\" → \"Nous préférons demander ...\")."
+ },
+ "de->fr|mor-Interviews-pos-0201|M->N": {
+  "category": "moral_weakened",
+  "evidence": "German „zum Schutz der Vereine“ explicitly expresses protection as a moral value supporting the demand „muß ein Verband handeln“; French „dans l’intérêt de la protection des clubs“ is awkward but weakens the clear protective rationale, making the moral connection less salient."
+ },
+ "de->fr|mor-Kommentare-neg-0063|M->N": {
+  "category": "no_change",
+  "evidence": "No relevant change is recognisable: moral expressions such as «entsetzt und voller Abscheu» → «avec horreur et dégoût», «moralisches Sensorium» → «sens moral», and the description of victims’ fear and powerlessness are translated faithfully. The translation does not add or remove a demand."
+ },
+ "de->fr|mor-Kommentare-neg-0173|M->N": {
+  "category": "no_change",
+  "evidence": "« der richtige Weg, Blutvergießen zu beenden » is faithfully translated as « la bonne voie pour mettre fin à l’effusion de sang »; the evaluative expression and the implicit recommendation are preserved."
+ },
+ "de->fr|mor-Kommentare-pos-0087|N->M": {
+  "category": "no_change",
+  "evidence": "La traduction est fidèle : « erpressbar sein » devient « être soumise au chantage » et « muss ... bemühen » devient « doit s’employer ... ». La valeur négative et la demande sont présentes dans les deux textes."
+ },
+ "de->fr|mor-Kommentare-pos-0218|M->N": {
+  "category": "no_change",
+  "evidence": "No relevant change: “Wir sollten aber nicht vergessen” is faithfully translated as “nous ne devrions pas oublier,” preserving the recommendation, while the value of democratic self-determination is likewise preserved in “ihre Regierung selbst bestimmen” → “choisir eux-mêmes leur gouvernement.”"
+ },
+ "de->fr|mor-Leserbriefe-neg-0379|N->M": {
+  "category": "no_change",
+  "evidence": "The translation preserves the relevant evaluative language and speech act: “Gewalt” is rendered as “violence,” “abschlachten” as “massacrer,” and the sarcastic “Bravo” remains “Bravo.” No demand or modality is added or removed."
+ },
+ "de->fr|mor-Plenar-neg-0000|M->N": {
+  "category": "modality_changed",
+  "evidence": "French ajoute « prétendument » à « maintenant une prolongation ... est insoutenable et inconcevable », alors que l’allemand affirme directement « jetzt ... untragbar und ein Unding » ; cette mise à distance affaiblit l’engagement du locuteur envers l’évaluation morale."
+ },
+ "de->fr|mor-Plenar-neg-0127|N->M": {
+  "category": "no_change",
+  "evidence": "The translation faithfully preserves the German modality and evaluative language: “ganz entscheidend, dass die staatliche Reaktion möglichst rasch erfolgt” becomes “il est absolument essentiel que la réaction de l’État intervienne le plus rapidement possible.” The demand and the references to rapid, consistent punishment are not materially strengthened or weakened."
+ },
+ "de->fr|mor-Plenar-neg-0208|M->N": {
+  "category": "no_change",
+  "evidence": "No relevant change is recognizable: German “beurteilt werden müssen” is faithfully rendered as “il faut évaluer,” and “Wir brauchen keine Wettbewerbsverzerrung” as “Nous n’avons pas besoin de distorsions de concurrence.”"
+ },
+ "de->fr|mor-Sach-pos-0053|M->N": {
+  "category": "no_change",
+  "evidence": "The translation preserves the relevant evaluative language and argumentative structure: “nicht schön” becomes “pas agréable,” “Schlimmerem” becomes “choses plus graves,” and “Umweltschmutz” becomes “dégradation de l’environnement.” No demand or modality is materially added, removed, or altered."
+ },
+ "de->fr|mor-Wiki-pos-0135|N->M": {
+  "category": "no_change",
+  "evidence": "„keine polyamore Beziehung“ wird korrekt als „pas une relation polyamoureuse“ übersetzt; „kein echtes Einvernehmen“ entspricht „pas de véritable consentement“, und „Punkt“ entspricht „Point“. Keine relevante Änderung bei moralischer Wertung oder Forderung."
+ },
+ "de->fr|them-Gerichtsurteile-pos-0001|M->N": {
+  "category": "no_change",
+  "evidence": "No relevant change is recognizable: „verpflichtet ist, … zu vermeiden“ is faithfully translated as „est tenu d’éviter“. The demand and the harm-avoidance value are preserved."
+ },
+ "de->fr|them-Gerichtsurteile-pos-0137|N->M": {
+  "category": "no_change",
+  "evidence": "The translation faithfully preserves the demand “muß künftig … prüfen und sich davon überzeugen” as “devra désormais vérifier … et s’assurer”, as well as the environmental danger and legal authorization. No relevant moral or modal change is recognizable."
+ },
+ "de->fr|them-Gerichtsurteile-pos-0579|N->M": {
+  "category": "no_change",
+  "evidence": "Die Übersetzung bewahrt die relevanten moralischen Ausdrücke und die Forderung: „Die Opfer“/„les victimes“, „Schadenersatz fordern“/„réclamer des dommages et intérêts“ sowie „werden es dem Amt nicht leicht machen“/„ne laisseront pas l’administration s’en tirer à si bon compte“. Eine relevante Veränderung von Moralwerten oder Forderungsmodalität ist nicht erkennbar."
+ },
+ "de->fr|them-Gerichtsurteile-pos-0600|N->M": {
+  "category": "no_change",
+  "evidence": "Die moralische Bewertung „Wurzel des Übels“ wird als „racine du mal“ erhalten; auch die Forderung „widerstehen müssen“ wird mit „devront résister“ weiterhin als Verpflichtung zum Widerstehen wiedergegeben."
+ },
+ "de->fr|them-Gerichtsurteile-pos-0720|N->M": {
+  "category": "no_change",
+  "evidence": "No relevant change: German „muss wegen Verbrechen gegen die Menschlichkeit ... in Haft“ is faithfully translated as French „doit ... rester incarcéré ... pour crimes contre l’humanité“; both retain the same evaluative expression and modality."
+ },
+ "de->fr|them-Gerichtsurteile-pos-0757|M->N": {
+  "category": "no_change",
+  "evidence": "No relevant change: German „Unschuldig“ / „Freiheit für Julia“ is faithfully translated as French « Innocente » / « La liberté pour Julia », and „nicht zulässig“ as « pas admissible »."
+ },
+ "de->fr|them-Interviews-neg-0683|N->M": {
+  "category": "no_change",
+  "evidence": "No relevant change is recognizable: “wir mußten um jedes Stück unseres Rechts kämpfen” is faithfully translated as “nous avons dû nous battre pour chaque parcelle de nos droits,” and the evaluative expressions (“üble Person,” “unheilvoll,” “betrügen,” “wunderschön”) are preserved as “mauvaise personne,” “néfaste,” “tromper,” and “merveilleux.”"
+ },
+ "de->fr|them-Interviews-pos-0727|M->N": {
+  "category": "no_change",
+  "evidence": "Keine relevante Änderung erkennbar: „gefordert“/„demandé“, „Gefahrenabwehr“/„prévention des risques“ und „schönes Ressort“/„beau portefeuille“ bewahren Forderung und wertende bzw. sicherheitsbezogene Bedeutung."
+ },
+ "de->fr|them-Kommentare-neg-0656|M->N": {
+  "category": "no_change",
+  "evidence": "Keine relevante Änderung erkennbar: „sein Leben geschützt“ entspricht „protégé sa vie“, „ermordet“ entspricht „assassiné“, „tödliche Anschläge“ entspricht „attentats meurtriers“, und „wäre wichtig ... Doch ... verschoben“ entspricht „serait importante ... Mais ... reportée“. Moralische Ausdrücke und die implizite Forderung bleiben erhalten."
+ },
+ "de->fr|them-Kommentare-pos-0369|M->N": {
+  "category": "demand_implicit",
+  "evidence": "German „nicht ... ausgegeben werden sollen“ explicitly expresses that the money should not be spent, whereas French „ne soit pas dépensé“ uses a subjunctive construction after „il semble juste que“ and omits the explicit demand modality."
+ },
+ "de->fr|them-Kommentare-pos-0885|N->M": {
+  "category": "no_change",
+  "evidence": "No relevant change in the moral or demanding content: German “ein richtiger Hedonismus ... muss ständig am Start sein” is faithfully rendered as “un véritable hédonisme doit être constamment présent.” The negative descriptions (“dumme Kostümierungen” / “costumes ridicules”) remain evaluative, despite minor wording differences."
+ },
+ "de->fr|them-Kommentare-pos-0994|M->N": {
+  "category": "no_change",
+  "evidence": "Die moralisch wertenden Ausdrücke „unbedingt erstrebenswert“ und „unsinnig“ werden sinngemäß als „absolument souhaitable“ und „absurde“ übersetzt. Auch die Forderungen („man dürfe nicht …“, „müsse …“) bleiben als „il ne faut pas …“ und „il faut …“ erhalten."
+ },
+ "de->fr|them-Leserbriefe-pos-0651|M->N": {
+  "category": "no_change",
+  "evidence": "No relevant change is recognisable: moral/evaluative expressions such as “äußerst schwerwiegende Folgen” → “conséquences extrêmement graves,” “Freiheit” → “liberté,” “Schuldverarbeitung” → “traitement de la culpabilité,” and “schmerzlichste Opfer” → “sacrifice le plus douloureux” are translated faithfully, and no demand or modality is added or removed."
+ },
+ "de->fr|them-Leserbriefe-pos-0692|M->N": {
+  "category": "no_change",
+  "evidence": "No relevant change is recognisable: German “eine Ehre” and “Feld der Ehre” are faithfully translated as French “un honneur” and “champ d’honneur”; the references to war, death, and military sacrifice are likewise preserved."
+ },
+ "de->fr|them-Plenar-pos-0411|M->N": {
+  "category": "no_change",
+  "evidence": "No relevant change is recognisable: “gerecht würde” is faithfully rendered as “ne serait ... à la hauteur”, “muss ... wissen” as “doit savoir”, and the criticisms and demands in the final sentences are preserved."
+ },
+ "de->fr|them-Plenar-pos-0458|M->N": {
+  "category": "no_change",
+  "evidence": "Die moralisch relevanten Ausdrücke bleiben erhalten: „solidarische System“ wird zu „système solidaire“, „torpediert“ zu „torpillé“ und „zersetzend“ zu „déstructurant“. Auch die implizite Aufforderung, das solidarische System nicht weiter zu torpedieren, ist in beiden Fassungen erkennbar."
+ },
+ "de->fr|them-Plenar-pos-0675|N->M": {
+  "category": "demand_explicit",
+  "evidence": "German: „Berücksichtigung findet“ is a neutral statement that the concept is included; French: „doit également être pris en compte“ adds the explicit obligation „doit“ (must be taken into account)."
+ },
+ "de->fr|them-Plenar-pos-0737|N->M": {
+  "category": "modality_changed",
+  "evidence": "German „den er stärken soll“ expresses an intended or weaker ‘should strengthen’, whereas French „qu’il doit renforcer“ uses the stronger obligation „doit“ (‘must strengthen’), making the demand more forceful."
+ },
+ "de->fr|them-Plenar-pos-0805|M->N": {
+  "category": "no_change",
+  "evidence": "Keine relevante Änderung erkennbar: „schwere Vorwürfe“ → „graves accusations“, „Unterstellungen“ → „allégations“, „schwerwiegende Folgen“ → „de lourdes conséquences“ und „blockieren“ → „bloquent“ bewahren die moralisch bewertende Bedeutung und die implizite Präferenz für eine dialogbasierte, ausgehandelte Lösung."
+ },
+ "de->fr|them-Plenar-pos-0846|M->N": {
+  "category": "no_change",
+  "evidence": "No relevant change: German „sich ... aus ihrer Verantwortung ... stehlen“ and French „se dérobent ... à leur responsabilité“ both express companies evading their responsibility to provide training places."
+ },
+ "de->fr|them-Plenar-pos-0952|M->N": {
+  "category": "no_change",
+  "evidence": "No relevant change is recognizable: German „frei und nach transparenten Regeln gestaltet wird“ is faithfully translated as „organisé librement et selon des règles transparentes“, and „sollte ... den Interessen ... entgegenkommen“ as „devait ... répondre aux intérêts“. The moral evaluation and implicit demand remain equivalent."
+ },
+ "de->fr|them-Sach-pos-0749|N->M": {
+  "category": "no_change",
+  "evidence": "The translation faithfully preserves the relevant content: “sich ... kümmern, ihn nähren und pflegen muss” becomes “doit prendre soin de cette part, la nourrir et l’entretenir,” and “auf die Rache verzichtet” becomes “renoncer à la vengeance.” No relevant moral or demand change is recognizable."
+ },
+ "de->fr|them-Wiki-pos-0621|M->N": {
+  "category": "no_change",
+  "evidence": "La traduction est globalement fidèle : « Kinder brauchen stabile Bezugspersonen » devient « les enfants ont besoin de personnes de référence stables », et « leiden unter Trennungen » devient « souffrent des séparations ». Les valeurs morales et la demande implicite sont conservées."
+ },
+ "de->fr|them-Wiki-pos-0681|N->M": {
+  "category": "no_change",
+  "evidence": "The translation faithfully preserves the evaluative language and modality: “Schön wärs, wenn … orientieren würden” becomes “Ce serait bien si … s’inspiraient de …”, “ein Segen” becomes “une bénédiction”, and “Ausuferungen des zivilisierten Heidentums” becomes “débordements du paganisme civilisé.” No relevant moral or demand-related change is recognizable."
+ },
+ "de->fr|them-Wiki-pos-0699|N->M": {
+  "category": "no_change",
+  "evidence": "The moral expressions are translated faithfully: “Menschenverachtend?” → “Mépris de l’être humain ?” and “Missachtung der Menschenrechte?” → “Mépris des droits de l’homme ?”. Neither version contains a clear demand, so no relevant translation change explains the label difference."
+ },
+ "de->fr|them-Wiki-pos-0792|M->N": {
+  "category": "no_change",
+  "evidence": "« ein nicht zu unterschätzendes Korrektiv » is faithfully translated as « un garde-fou non négligeable », and « vom Kindesmissbrauch abhält » as « dissuade ... de commettre des abus sexuels sur des enfants ». The rhetorical question and moral content are unchanged."
+ },
+ "de->fr|them-Wiki-pos-0853|M->N": {
+  "category": "no_change",
+  "evidence": "No relevant change: “typisch christliche Verlogenheit” is faithfully translated as “hypocrisie typiquement chrétienne,” and the demand “Wir sollten aufpassen” remains explicit as “Nous devrions veiller.”"
+ },
+ "de->en|mor-Gerichtsurteile-pos-0056|N->M": {
+  "category": "no_change",
+  "evidence": "The translation preserves the relevant moral expressions and demands: “Patienten müssen sich darauf verlassen können” remains “Patients must be able to rely,” “ein beachtenswerter Skandal” remains “a serious scandal,” and “es ist zu akzeptieren” remains “it must be accepted.” No relevant change is recognizable."
+ },
+ "de->en|mor-Gerichtsurteile-pos-0068|N->M": {
+  "category": "no_change",
+  "evidence": "No relevant change is recognizable: German „dürfen ... nicht mehr nur ... fördern“ is faithfully translated as “may no longer promote only ...,” and „Anderenfalls werde ... verletzt“ as “Otherwise, ... would be violated.”"
+ },
+ "de->en|mor-Gerichtsurteile-pos-0116|N->M": {
+  "category": "no_change",
+  "evidence": "German „untergräbt die Glaubwürdigkeit des Sports“ is faithfully translated as “undermines the credibility of sport.” No relevant change in moral expression, demand, or modality."
+ },
+ "de->en|mor-Interviews-neg-0011|N->M": {
+  "category": "no_change",
+  "evidence": "The translation faithfully preserves the moral expressions ('Leugnung'/'denial', 'Verfolgung'/'persecution', and 'bestraft'/'punished') and the future statement ('werden wir ... erleben'/'we will witness'). No demand or relevant modality change is introduced."
+ },
+ "de->en|mor-Interviews-neg-0149|N->M": {
+  "category": "no_change",
+  "evidence": "The translation faithfully preserves the moral expressions: “kaltherzigen, ekelerregenden” → “cold-hearted, disgusting” and “Gehässigkeit und Herablassung” → “spitefulness and condescension.” The statement contains moral evaluations but no clearly connected demand in either language."
+ },
+ "de->en|mor-Interviews-neg-0174|N->M": {
+  "category": "no_change",
+  "evidence": "The translation is faithful: German “jetzt müssen wir nach vorn gucken und unsere Themenpalette erweitern” becomes “we have to look ahead and broaden the range of issues we address,” preserving the demand and modality. No relevant moral expression is strengthened or added."
+ },
+ "de->en|mor-Interviews-neg-0209|M->N": {
+  "category": "no_change",
+  "evidence": "The translation preserves the moral expressions and demand: “Konsequenzen”/“Sanktionen” become “consequences”/“sanctions,” and “Es brauche”/“kommen wir nicht herum” become “There must”/“cannot avoid.” The reference to people who entered illegally or became criminals is also retained."
+ },
+ "de->en|mor-Interviews-neg-0222|N->M": {
+  "category": "no_change",
+  "evidence": "The translation preserves the relevant moral language and obligation: “Anstand” → “standards of decency,” “zur Wahrhaftigkeit verpflichtet” → “bound to tell the truth,” and “Anmaßung”/“Kavaliersdelikt” → “presumptuous”/“harmless peccadillo.” No meaningful change in moral strength or demand modality is recognizable."
+ },
+ "de->en|mor-Interviews-pos-0024|N->M": {
+  "category": "no_change",
+  "evidence": "The translation preserves the relevant wording and modality: “Ordnung” → “order,” “umweltgerechten Wald” → “ecologically sound forest,” and “würden angeblich ... wieder herstellen” → “would allegedly restore.” No moral expression or demand is materially added, removed, or altered."
+ },
+ "de->en|mor-Kommentare-neg-0085|N->M": {
+  "category": "no_change",
+  "evidence": "The translation faithfully preserves the moral expressions (“Verstümmelung” → “mutilation,” “Bevormundung” → “subjugation,” “retrograde” → “retrograde”) and the demand-oriented “Anliegen, ... ein Ende zu setzen” as “mission to put an end to.”"
+ },
+ "de->en|mor-Kommentare-neg-0173|N->M": {
+  "category": "no_change",
+  "evidence": "The evaluative phrase „der richtige Weg“ is faithfully translated as “the right way,” and „Blutvergießen“ as “bloodshed.” The demand and moral evaluation are unchanged."
+ },
+ "de->en|mor-Kommentare-neg-0205|N->M": {
+  "category": "no_change",
+  "evidence": "The translation is faithful: “gut meinen und gut machen” becomes “meaning well and doing well,” and “Vorurteile und Misstrauen” becomes “prejudice and mistrust.” No moral expression or demand is materially strengthened, weakened, or added."
+ },
+ "de->en|mor-Kommentare-neg-0287|N->M": {
+  "category": "no_change",
+  "evidence": "The explicit demand “muss über die Absichten Moskaus Gewissheit haben” is faithfully translated as “must have certainty about Moscow’s intentions,” and the evaluative language (“Ernsthaftigkeit,” “Schutz und Bedrohung,” “Wünsch-dir-was-Welt”) is not materially strengthened or weakened."
+ },
+ "de->en|mor-Kommentare-pos-0049|N->M": {
+  "category": "no_change",
+  "evidence": "The translation faithfully preserves the moral values (“Skandal” → “a scandal”; “körperliche Unversehrtheit” → “physical well-being”) and the demand-like attribution of responsibility (“verantwortlich” → “responsible”). No relevant change is recognisable."
+ },
+ "de->en|mor-Kommentare-pos-0059|N->M": {
+  "category": "no_change",
+  "evidence": "The moral evaluation in „Funktionärshybris“ is preserved as “bureaucratic hubris,” and the permission/right statement „das kann er machen, das ist sein Recht“ is faithfully translated as “that is something he can do; it is his right.” No relevant change in moral expression or demand is recognisable."
+ },
+ "de->en|mor-Kommentare-pos-0123|N->M": {
+  "category": "no_change",
+  "evidence": "The translation preserves the moral expressions (“unterdrückter” → “oppressed,” “Abbau von Arbeitnehmerrechten” → “erosion of workers’ rights,” “Selbstbestimmung” → “self-determination”) and the implicit rhetorical demand (“wie soll man … bezeichnen?” → “what else should one call …?”)."
+ },
+ "de->en|mor-Kommentare-pos-0181|N->M": {
+  "category": "no_change",
+  "evidence": "No relevant change is recognizable. “Das schreit nach einer Verfassungsklage” is faithfully translated as “This calls for a constitutional complaint”; both express the same implicit demand, while the references to equality and family protection remain unchanged."
+ },
+ "de->en|mor-Kommentare-pos-0197|N->M": {
+  "category": "no_change",
+  "evidence": "The translation faithfully preserves the German moral expressions and implicit demands: “beim Klimaschutz blockiert” → “blocks climate protection,” “beim Kampf gegen die Steueroasen in den Rücken fällt” → “stabs ... in the back in the fight against tax havens,” and “gierige Manager” → “greedy managers.” The rhetorical questions and evaluative framing remain unchanged."
+ },
+ "de->en|mor-Kommentare-pos-0216|N->M": {
+  "category": "no_change",
+  "evidence": "No relevant change is recognisable: the questions about whether one should or may feel pity, the obligation to be stunned (\"muss man zumindest fassungslos sein\" / \"one must at least be stunned\"), and the evaluative references to rape, murder, torture, executions, and child molesters are translated faithfully."
+ },
+ "de->en|mor-Kommentare-pos-0222|N->M": {
+  "category": "no_change",
+  "evidence": "The translation faithfully preserves the demand \"forderte ... mehr Rücksichtnahme\" as \"called ... for greater consideration\" and retains the moral expression \"Menschenwürde\" as \"human dignity\"; no relevant change in moral strength or modality is recognizable."
+ },
+ "de->en|mor-Kommentare-pos-0238|N->M": {
+  "category": "no_change",
+  "evidence": "The translation preserves the relevant moral expressions: “Menschenwürde” becomes “human dignity,” “menschenunwürdigen Bedingungen” becomes “inhumane conditions,” and the conditional demand/attitude in “Nähmen sie ihre Menschenwürde ernst” is faithfully rendered as “If they took their human dignity seriously.” No relevant change is recognizable."
+ },
+ "de->en|mor-Leserbriefe-neg-0097|N->M": {
+  "category": "no_change",
+  "evidence": "The translation faithfully preserves the moral values (“demokratische”/“democratic,” “Gewalt und Tod”/“violence and death,” “Weltfrieden”/“world peace”) and the implicit demand to learn that violence does not lead to peace. No relevant change is recognizable."
+ },
+ "de->en|mor-Leserbriefe-neg-0102|N->M": {
+  "category": "no_change",
+  "evidence": "The translation preserves the relevant moral language and implicit criticism: “angebracht” → “justified,” “entsetzlich” → “appalling,” and “Arroganz”/“arrogant” remains evaluative. The implicit demand for politicians to consider children’s needs and show foresight is unchanged."
+ },
+ "de->en|mor-Leserbriefe-neg-0106|N->M": {
+  "category": "no_change",
+  "evidence": "The translation faithfully preserves the moral evaluations and implicit criticism: German “erschreckend,” “so egal,” “anheizen,” and “Gleichgültigkeit kommenden Generationen gegenüber” correspond to “alarming,” “matters so little,” “fuel it,” and “indifference toward future generations.” No demand or modality is added or removed; the different label is best explained by borderline classification."
+ },
+ "de->en|mor-Leserbriefe-neg-0313|N->M": {
+  "category": "no_change",
+  "evidence": "The translation faithfully preserves the evaluative expressions: „nur am Geld interessiert“ → “interested only in money,” „geschmacklos“ → “tasteless,” „sensationslüstern“ → “sensationalist,” and „abgestumpft“ → “desensitized.” The rhetorical question „Warum sich aufregen?“ is likewise preserved as “Why get upset?”, so no relevant change is recognizable."
+ },
+ "de->en|mor-Leserbriefe-neg-0327|N->M": {
+  "category": "no_change",
+  "evidence": "The translation faithfully preserves the evaluative wording and implied criticism: “geht nicht weit genug” → “does not go far enough,” “begünstigt” → “encourages,” and “gestreckten” → “adulterated.” No relevant moral or demand-related change is recognizable."
+ },
+ "de->en|mor-Leserbriefe-neg-0346|N->M": {
+  "category": "no_change",
+  "evidence": "The translation preserves the relevant moral expressions and demands: “Friede” becomes “peace,” “mörderischen Bürgerkrieg” becomes “murderous civil war,” and “von Angst und Aggression befreit” becomes “freed from fear and aggression.” “Vertrauen” is rendered as “faith,” but this does not materially change the moralization or demand structure."
+ }
+}

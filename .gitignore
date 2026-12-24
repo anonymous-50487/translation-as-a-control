@@ -1,0 +1,6 @@
+models/*/*
+data/*/*
+!data/dimi/*
+__pycache__/
+.venv
+.DS_Store

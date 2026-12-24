@@ -1,0 +1,33 @@
+language,matched_entry,original_entry,sheet,error_type,likely_german_source,explanation,native_passages_pct,translated_passages_pct
+de,wahr,wahren,positive,lemmatization,wahren,verb 'wahren' (to preserve) lemmatized to the adjective 'wahr' (true),1.1,0.0
+de,nötig,nötigen,negative,lemmatization,nötigen,verb 'nötigen' (to coerce) lemmatized to the adjective 'nötig' (necessary),0.9,0.0
+en,do,did,negative,translation + lemmatization,Tat,"noun 'Tat' (deed) translated as the verb form 'did', lemmatized to the auxiliary 'do'",45.1,30.1
+en,would,would,positive,translation,Würde,noun 'Würde' (dignity) translated as the modal verb 'würde' (would),18.5,17.0
+en,say,say,positive,translation,Mitsprache,'Mitsprache' (having a say) translated as the bare verb 'say',21.9,12.3
+en,get,get,negative,translation,Kriegen,"'Kriegen' (plural of 'Krieg', war) read as the verb 'kriegen' (to get)",16.2,3.8
+en,just,just,positive,function word,gerecht,"correct translation of 'gerecht', but coincides with the adverb 'just'",14.2,6.6
+en,need,need,positive,function word,Bedürfnis / Not,"correct translation of 'Bedürfnis', but coincides with the modal/verb 'need'",10.8,7.0
+en,probably,probably,positive,translation,Wohl,noun 'Wohl' (well-being) read as the adverb 'wohl' (probably),2.0,1.8
+en,believe,believe,positive,translation,Glaube(n),"noun 'Glaube' (faith, belief) translated as the verb 'believe'",5.8,5.7
+en,consider,consider; considers,positive,translation,Rücksicht,noun 'Rücksicht' (consideration) translated as the verb 'consider',4.1,4.0
+en,back,backing,positive,lemmatization,Rückhalt,'backing' (support) lemmatized to 'back',6.6,3.7
+en,fact,facts,positive,lemmatization,Fakten,"'facts' lemmatized to 'fact', which matches 'in fact', 'the fact that'",5.9,5.2
+en,question,questioning,negative,lemmatization,Infragestellung,'questioning' lemmatized to 'question',5.5,5.2
+en,understand,understanding,positive,lemmatization,Verständnis,noun 'understanding' lemmatized to the verb 'understand',4.3,4.4
+en,open,opening,positive,lemmatization,Öffnung,noun 'opening' lemmatized to 'open',2.6,2.0
+en,appropriate,appropriated,negative,lemmatization,Aneignung,"'appropriated' lemmatized to 'appropriate', which matches the adjective (suitable)",0.5,0.9
+en,manner,manners,positive,lemmatization,Anstand / Sitte?,'manners' (etiquette) lemmatized to 'manner' (way),0.4,1.1
+en,federal,federal,positive,translation,bundesstaatlich,"rare German term rendered by the general adjective 'federal' (Federal Government, federal states)",2.0,8.1
+fr,avoir,aurait,positive,translation + lemmatization,Würde,"noun 'Würde' (dignity) translated as the verb form 'aurait' (would have), lemmatized to the auxiliary 'avoir'",80.3,69.6
+fr,devoir,devoir,positive,function word,Pflicht,"correct translation of 'Pflicht' (duty), but coincides with the modal verb 'devoir' (must)",21.7,24.2
+fr,dire,dire,positive,translation,Mitsprache?,'Mitsprache' ('avoir son mot à dire') rendered as the bare verb 'dire' (to say),17.6,8.0
+fr,manière,manières,positive,lemmatization,Anstand / Sitte?,"'manières' (etiquette) lemmatized to 'manière' (way), as in 'de manière'",5.1,9.3
+fr,fait,faits,positive,lemmatization,Fakten,"'faits' lemmatized to 'fait', which matches 'en fait', 'le fait que'",3.1,1.3
+fr,intégrer,intègre,positive,lemmatization,Integrität,adjective 'intègre' (honest) lemmatized to the verb 'intégrer' (to integrate),0.6,0.7
+fr,répondre,répondre,positive,translation,verantworten,'verantworten' ('répondre de') rendered as the bare verb 'répondre' (to answer),4.7,1.7
+fr,ensemble,ensemble,positive,function word,Miteinander,"'Miteinander' rendered as 'ensemble', which coincides with the adverb (together)",6.1,3.1
+fr,grâce,grâce,positive,function word,Gnade,"correct translation of 'Gnade', but matches the preposition 'grâce à' (thanks to)",2.5,2.2
+fr,petit,petit,negative,translation,kleinkariert / kleinbürgerlich?,pejorative German adjective rendered as 'petit' (small),4.5,4.0
+fr,obtenir,obtenir,negative,translation,?,verb 'obtenir' (to obtain) has no moral meaning; probably part of a phrase ('obtenir par la force'),3.2,2.0
+fr,chanter,chanté,negative,lemmatization,?,'chanté' (sung) lemmatized to 'chanter'; probably a truncated 'chantage' (blackmail),0.2,0.5
+fr,fédéral,fédéral,positive,translation,bundesstaatlich,rare German term rendered by the general adjective 'fédéral',0.4,7.8

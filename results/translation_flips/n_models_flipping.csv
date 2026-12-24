@@ -1,0 +1,23 @@
+group,direction,models flipping,observed,expected (independent)
+fine-tuned: multi,de->en,0,984,748.8763748482861
+fine-tuned: multi,de->en,1,366,704.3687571145335
+fine-tuned: multi,de->en,2,240,242.60260759436417
+fine-tuned: multi,de->en,3,116,36.18301407452639
+fine-tuned: multi,de->en,4,28,1.9692463682897225
+fine-tuned: multi,de->fr,0,644,306.0511691960363
+fine-tuned: multi,de->fr,1,344,695.4720073232452
+fine-tuned: multi,de->fr,2,343,542.6633527041048
+fine-tuned: multi,de->fr,3,273,171.05259583791008
+fine-tuned: multi,de->fr,4,130,18.760874938703783
+prompted: best 5,de->en,0,1247,1117.8121210219385
+prompted: best 5,de->en,1,305,515.2209429409849
+prompted: best 5,de->en,2,134,92.48443052637387
+prompted: best 5,de->en,3,39,8.125792112681282
+prompted: best 5,de->en,4,9,0.3507473218857805
+prompted: best 5,de->en,5,0,0.005966076136103999
+prompted: best 5,de->fr,0,1256,1136.1775184178166
+prompted: best 5,de->fr,1,302,502.7376623845542
+prompted: best 5,de->fr,2,133,87.31534155689975
+prompted: best 5,de->fr,3,39,7.451432760762475
+prompted: best 5,de->fr,4,4,0.3128681804749122
+prompted: best 5,de->fr,5,0,0.005176699491836589

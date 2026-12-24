@@ -1,0 +1,23 @@
+{
+  "type": "json_schema",
+  "json_schema": {
+    "name": "FlipCategory",
+    "strict": true,
+    "schema": {
+      "type": "object",
+      "properties": {
+        "category": {
+          "type": "string",
+          "enum": ["moral_weakened", "moral_strengthened", "demand_explicit", "demand_implicit", "modality_changed",
+                   "translation_error", "no_change"]
+        },
+        "evidence": {
+          "type": "string",
+          "description": "the changed words, German vs. translation"
+        }
+      },
+      "required": ["category", "evidence"],
+      "additionalProperties": false
+    }
+  }
+}

@@ -1,0 +1,41 @@
+language,condition,genre,stratum,n_original,moralizations_original,share_original,n_selected,moralizations_selected,share_selected
+de,balanced,Interviews,Interviews,1263,281,0.222486144101346,937,281,0.29989327641408753
+de,balanced,Kommentare,Kommentare,1232,287,0.23295454545454544,957,287,0.2998955067920585
+de,balanced,Sachbücher,Sachbücher,1162,44,0.0378657487091222,147,44,0.29931972789115646
+de,balanced,Wikipedia_Diskussionen,Wikipedia_Diskussionen,1132,70,0.061837455830388695,233,70,0.30042918454935624
+de,balanced,Plenarprotokolle,Plenarprotokolle,1083,251,0.23176361957525393,837,251,0.2998805256869773
+de,balanced,Leserbriefe,Leserbriefe,1065,192,0.18028169014084508,640,192,0.3
+de,balanced,Gerichtsurteile,Gerichtsurteile,916,94,0.10262008733624454,313,94,0.3003194888178914
+en,balanced,Interviews,Interviews,1227,317,0.25835370823145887,1057,317,0.29990539262062443
+en,balanced,Plenarprotokolle,Plenarprotokolle,997,222,0.2226680040120361,740,222,0.3
+en,balanced,Leserbriefe,Leserbriefe,925,369,0.3989189189189189,794,238,0.29974811083123426
+en,balanced,Kommentare,Kommentare,683,439,0.6427525622254758,349,105,0.3008595988538682
+en,balanced,Wikipedia_Diskussionen,Wikipedia_Diskussionen,358,134,0.3743016759776536,320,96,0.3
+en,balanced,Sachbücher,pooled: Gerichtsurteile + Sachbücher,171,31,0.18128654970760233,79,31,0.3924050632911392
+en,balanced,Gerichtsurteile,pooled: Gerichtsurteile + Sachbücher,158,15,0.0949367088607595,74,15,0.20270270270270271
+fr,balanced,Plenarprotokolle,Plenarprotokolle,930,590,0.6344086021505376,486,146,0.3004115226337449
+fr,balanced,Sachbücher,Sachbücher,349,109,0.3123209169054441,343,103,0.30029154518950435
+fr,balanced,Wikipedia_Diskussionen,pooled: Kommentare + Wikipedia_Diskussionen,314,239,0.7611464968152867,87,12,0.13793103448275862
+fr,balanced,Gerichtsurteile,Gerichtsurteile,238,99,0.41596638655462187,199,60,0.3015075376884422
+fr,balanced,Interviews,Interviews,197,60,0.30456852791878175,196,59,0.3010204081632653
+fr,balanced,Kommentare,pooled: Kommentare + Wikipedia_Diskussionen,196,187,0.9540816326530612,33,24,0.7272727272727273
+de,size_control,Interviews,Interviews,1263,281,0.222486144101346,653,145,0.222052067381317
+de,size_control,Kommentare,Kommentare,1232,287,0.23295454545454544,637,148,0.23233908948194662
+de,size_control,Sachbücher,Sachbücher,1162,44,0.0378657487091222,602,23,0.03820598006644518
+de,size_control,Wikipedia_Diskussionen,Wikipedia_Diskussionen,1132,70,0.061837455830388695,586,36,0.06143344709897611
+de,size_control,Plenarprotokolle,Plenarprotokolle,1083,251,0.23176361957525393,561,130,0.23172905525846701
+de,size_control,Leserbriefe,Leserbriefe,1065,192,0.18028169014084508,551,99,0.17967332123411978
+de,size_control,Gerichtsurteile,Gerichtsurteile,916,94,0.10262008733624454,474,49,0.10337552742616034
+en,size_control,Interviews,Interviews,1227,317,0.25835370823145887,927,240,0.2588996763754045
+en,size_control,Plenarprotokolle,Plenarprotokolle,997,222,0.2226680040120361,753,168,0.22310756972111553
+en,size_control,Leserbriefe,Leserbriefe,925,369,0.3989189189189189,699,279,0.39914163090128757
+en,size_control,Kommentare,Kommentare,683,439,0.6427525622254758,516,332,0.6434108527131783
+en,size_control,Wikipedia_Diskussionen,Wikipedia_Diskussionen,358,134,0.3743016759776536,270,101,0.37407407407407406
+en,size_control,Sachbücher,Sachbücher,171,31,0.18128654970760233,129,23,0.17829457364341086
+en,size_control,Gerichtsurteile,Gerichtsurteile,158,15,0.0949367088607595,119,11,0.09243697478991597
+fr,size_control,Plenarprotokolle,Plenarprotokolle,930,590,0.6344086021505376,563,357,0.6341030195381883
+fr,size_control,Sachbücher,Sachbücher,349,109,0.3123209169054441,211,66,0.3127962085308057
+fr,size_control,Wikipedia_Diskussionen,Wikipedia_Diskussionen,314,239,0.7611464968152867,189,144,0.7619047619047619
+fr,size_control,Gerichtsurteile,Gerichtsurteile,238,99,0.41596638655462187,144,60,0.4166666666666667
+fr,size_control,Interviews,Interviews,197,60,0.30456852791878175,119,36,0.3025210084033613
+fr,size_control,Kommentare,Kommentare,196,187,0.9540816326530612,118,113,0.9576271186440678

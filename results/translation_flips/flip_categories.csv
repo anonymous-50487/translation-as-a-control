@@ -1,0 +1,10 @@
+group,fine-tuned: multi,fine-tuned: multi,fine-tuned: multi,prompted: best 5,prompted: best 5,prompted: best 5
+direction,all (%),de->en,de->fr,all (%),de->en,de->fr
+category,,,,,,
+moral_weakened,0.0,0,0,3.2967032967032965,2,1
+moral_strengthened,2.6315789473684212,1,0,1.098901098901099,1,0
+demand_explicit,0.0,0,0,2.197802197802198,1,1
+demand_implicit,0.0,0,0,1.098901098901099,0,1
+modality_changed,0.0,0,0,3.2967032967032965,1,2
+translation_error,0.0,0,0,1.098901098901099,1,0
+no_change,97.36842105263158,31,6,87.91208791208791,42,38

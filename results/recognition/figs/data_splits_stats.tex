@@ -1,0 +1,43 @@
+\begin{table}
+\centering
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{ccccc}
+\toprule
+Language & Split & Instances & Percentage & Proportion Moralizations \\
+\midrule
+\multirow{5}{*}{de} & total & 11552 & 100.00 & 17.86 \\
+\cline{2-5}
+ & dev & 1965 & 17.01 & 15.57 \\
+ & test & 1584 & 13.71 & 30.87 \\
+ & test-150 & 150 & 1.30 & 32.67 \\
+ & train & 7853 & 67.98 & 15.52 \\
+\midrule
+\multirow{5}{*}{en} & total & 6140 & 100.00 & 33.71 \\
+\cline{2-5}
+ & dev & 944 & 15.37 & 33.79 \\
+ & test & 818 & 13.32 & 32.15 \\
+ & test-150 & 150 & 2.44 & 30.67 \\
+ & train & 4228 & 68.86 & 34.11 \\
+\midrule
+\multirow{5}{*}{fr} & total & 2853 & 100.00 & 56.40 \\
+\cline{2-5}
+ & dev & 453 & 15.88 & 64.24 \\
+ & test & 326 & 11.43 & 57.06 \\
+ & test-150 & 150 & 5.26 & 26.67 \\
+ & train & 1924 & 67.44 & 56.76 \\
+\midrule
+\multirow{3}{*}{de->en} & total & 1734 & 100.00 & 31.03 \\
+\cline{2-5}
+ & test & 1584 & 91.35 & 30.87 \\
+ & test-150 & 150 & 8.65 & 32.67 \\
+\midrule
+\multirow{3}{*}{de->fr} & total & 1734 & 100.00 & 31.03 \\
+\cline{2-5}
+ & test & 1584 & 91.35 & 30.87 \\
+ & test-150 & 150 & 8.65 & 32.67 \\
+\bottomrule
+\end{tabular}
+}
+\caption{Dataset Statistics for all data splits.}
+\label{tab:data_splits_stats}
+\end{table}

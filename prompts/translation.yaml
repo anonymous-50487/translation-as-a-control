@@ -1,0 +1,7 @@
+user: |+
+  Please translate the text in the <text> field from German to {target_language}.
+  Preserve the original meaning, tone, and level of formality as closely as possible.
+  Only return the translated text without any additional commentary or formatting.
+  <text>
+  {text}
+  </text>

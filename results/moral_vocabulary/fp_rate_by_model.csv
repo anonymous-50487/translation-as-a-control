@@ -1,0 +1,68 @@
+group,model,de,en,fr
+"fine-tuned, language seen",llama-1b-ft-de,0.07604895104895106,,
+"fine-tuned, language seen",llama-1b-ft-de+en,0.049825174825174824,0.23195084485407066,
+"fine-tuned, language seen",llama-1b-ft-de+fr,0.05856643356643357,,0.1646586345381526
+"fine-tuned, language seen",llama-1b-ft-en,,0.2196620583717358,
+"fine-tuned, language seen",llama-1b-ft-en+fr,,0.15514592933947774,0.1927710843373494
+"fine-tuned, language seen",llama-1b-ft-fr,,,0.18875502008032127
+"fine-tuned, language seen",llama-1b-ft-multi,0.10052447552447552,0.1935483870967742,0.18875502008032127
+"fine-tuned, language seen",llama-8b-ft-de,0.06381118881118882,,
+"fine-tuned, language seen",llama-8b-ft-de+en,0.06118881118881119,0.13671274961597543,
+"fine-tuned, language seen",llama-8b-ft-de+fr,0.07692307692307693,,0.2570281124497992
+"fine-tuned, language seen",llama-8b-ft-en,,0.16589861751152074,
+"fine-tuned, language seen",llama-8b-ft-en+fr,,0.23195084485407066,0.1606425702811245
+"fine-tuned, language seen",llama-8b-ft-fr,,,0.321285140562249
+"fine-tuned, language seen",llama-8b-ft-multi,0.04283216783216783,0.13517665130568357,0.24096385542168675
+"fine-tuned, language seen",mmbert-ft-de,0.057692307692307696,,
+"fine-tuned, language seen",mmbert-ft-de+en,0.043706293706293704,0.23348694316436253,
+"fine-tuned, language seen",mmbert-ft-de+fr,0.03409090909090909,,0.40160642570281124
+"fine-tuned, language seen",mmbert-ft-en,,0.20430107526881722,
+"fine-tuned, language seen",mmbert-ft-en+fr,,0.2073732718894009,0.321285140562249
+"fine-tuned, language seen",mmbert-ft-fr,,,0.3132530120481928
+"fine-tuned, language seen",mmbert-ft-multi,0.032342657342657344,0.22119815668202766,0.3293172690763052
+"fine-tuned, language seen",xlm-roberta-ft-de,0.0777972027972028,,
+"fine-tuned, language seen",xlm-roberta-ft-de+en,0.08391608391608392,0.21658986175115208,
+"fine-tuned, language seen",xlm-roberta-ft-de+fr,0.011363636363636364,,0.5100401606425703
+"fine-tuned, language seen",xlm-roberta-ft-en,,0.19047619047619047,
+"fine-tuned, language seen",xlm-roberta-ft-en+fr,,0.18433179723502305,0.27710843373493976
+"fine-tuned, language seen",xlm-roberta-ft-fr,,,0.3654618473895582
+"fine-tuned, language seen",xlm-roberta-ft-multi,0.026223776223776224,0.2073732718894009,0.36947791164658633
+"fine-tuned, language unseen",llama-1b-ft-de,,0.1827956989247312,0.08032128514056225
+"fine-tuned, language unseen",llama-1b-ft-de+en,,,0.04417670682730924
+"fine-tuned, language unseen",llama-1b-ft-de+fr,,0.16897081413210446,
+"fine-tuned, language unseen",llama-1b-ft-en,0.10926573426573427,,0.0642570281124498
+"fine-tuned, language unseen",llama-1b-ft-en+fr,0.24737762237762237,,
+"fine-tuned, language unseen",llama-1b-ft-fr,0.26573426573426573,0.21505376344086022,
+"fine-tuned, language unseen",llama-8b-ft-de,,0.2196620583717358,0.08032128514056225
+"fine-tuned, language unseen",llama-8b-ft-de+en,,,0.040160642570281124
+"fine-tuned, language unseen",llama-8b-ft-de+fr,,0.3087557603686636,
+"fine-tuned, language unseen",llama-8b-ft-en,0.09353146853146853,,0.0642570281124498
+"fine-tuned, language unseen",llama-8b-ft-en+fr,0.3374125874125874,,
+"fine-tuned, language unseen",llama-8b-ft-fr,0.30244755244755245,0.11059907834101383,
+"fine-tuned, language unseen",mmbert-ft-de,,0.17511520737327188,0.0321285140562249
+"fine-tuned, language unseen",mmbert-ft-de+en,,,0.060240963855421686
+"fine-tuned, language unseen",mmbert-ft-de+fr,,0.19047619047619047,
+"fine-tuned, language unseen",mmbert-ft-en,0.10576923076923077,,0.04819277108433735
+"fine-tuned, language unseen",mmbert-ft-en+fr,0.24475524475524477,,
+"fine-tuned, language unseen",mmbert-ft-fr,0.2980769230769231,0.40860215053763443,
+"fine-tuned, language unseen",xlm-roberta-ft-de,,0.07834101382488479,0.05220883534136546
+"fine-tuned, language unseen",xlm-roberta-ft-de+en,,,0.0963855421686747
+"fine-tuned, language unseen",xlm-roberta-ft-de+fr,,0.1674347158218126,
+"fine-tuned, language unseen",xlm-roberta-ft-en,0.26573426573426573,,0.1285140562248996
+"fine-tuned, language unseen",xlm-roberta-ft-en+fr,0.270979020979021,,
+"fine-tuned, language unseen",xlm-roberta-ft-fr,0.43356643356643354,0.45314900153609833,
+prompted: MoE > 100B,llama-17b-16e-instruct,0.05944055944055944,0.07680491551459294,0.012048192771084338
+prompted: MoE > 100B,openai-120b-instruct,0.1284965034965035,0.14285714285714285,0.07630522088353414
+prompted: MoE > 100B,qwen-122b-instruct,0.05856643356643357,0.07834101382488479,0.028112449799196786
+prompted: best 5,anthropic-haiku-4-5,0.15821678321678323,0.23195084485407066,0.09236947791164658
+prompted: best 5,cohere-111b-instruct,0.1346153846153846,0.1259600614439324,0.07228915662650602
+prompted: best 5,llama-70b-instruct,0.08566433566433566,0.1152073732718894,0.04417670682730924
+prompted: best 5,qwen-14b-instruct,0.18793706293706294,0.1443932411674347,0.07630522088353414
+prompted: best 5,typesafe-ai-jev,0.15384615384615385,0.14746543778801843,0.04417670682730924
+prompted: degenerate,llama-1b-instruct,0.9991258741258742,1.0,1.0
+prompted: degenerate,llama-3b-instruct,0.009615384615384616,0.03225806451612903,0.008032128514056224
+prompted: degenerate,qwen-7b-instruct,0.022727272727272728,0.029185867895545316,0.004016064257028112
+prompted: other,openai-5-4-mini,0.08916083916083917,0.07219662058371736,0.05622489959839357
+prompted: small (<= 8B),cohere-8b-instruct,0.4798951048951049,0.46236559139784944,0.27710843373493976
+prompted: small (<= 8B),llama-8b-instruct,0.09003496503496504,0.043010752688172046,0.020080321285140562
+prompted: small (<= 8B),mistral-7b-instruct,0.38374125874125875,0.40706605222734255,0.28112449799196787

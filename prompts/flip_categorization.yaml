@@ -1,0 +1,135 @@
+#   moral_weakened      them-Plenar-pos-0635      de->fr  fine-tuned multi  M->N
+#   moral_strengthened  them-Plenar-pos-0375      de->en  prompted best 5   N->M
+#   demand_explicit     them-Plenar-pos-0675      de->fr  prompted best 5   N->M
+#   demand_implicit     constructed (no clear case among the candidates)
+#   modality_changed    mor-Leserbriefe-pos-0003  de->en  fine-tuned multi  N->M
+#   translation_error   mor-Gerichtsurteile-neg-0019  de->en  (no flip; translation corrected by the test-150 annotator)
+#   no_change           mor-Wiki-pos-0135         de->en  prompted best 5   N->M
+
+
+user: |-
+  You compare a German passage with its machine translation into {target}. Several classifiers labelled the
+  German passage as {before} but the translation as {after}. A passage is a moralization according to the
+  following definition:
+
+  <moralization_definition>
+  A moralization must simultaneously fulfill all three of the following criteria:
+  1. The text must contain indications of one or more moral values.
+      - Moral values can be positive (and should be pursued, such as "peace", "safe", or "support") or negative (and should be avoided or fought against, such as "injustice", "unfair", or "insult").
+      - Moral values can be expressed through individual words (nouns such as "security" or "war", adjectives such as "just" or "unfair", or verbs such as "protect" or "deceive") or phrases (such as "the cruel war" or "the devious plan").
+      - Moral values have been studied within the framework of Moral Foundations Theory (MFT) and can be categorized into the following categories: Care, Harm, Fairness, Cheating, Loyalty, Betrayal, Authority, Subversion of Authority, Purity, Degradation, Liberty, Oppression.
+  2. The text must contain a demand to do something, refrain from doing something, or adopt a particular attitude.
+      - The demand can be explicit (e.g., "Women should earn as much as men") or implicit ("Despite having the same legal status, women still earn less than men").
+      - Implicit demands do occur and count as demands.
+          - Attention: Implicit demands must be unambiguously reconstructible from the context. Do not speculate. If you are unsure, answer with False.
+  3. Connection between the demand and the moral value: The moral value from Criterion 1 is used to argumentatively support or reinforce the demand from Criterion 2.
+      - The argumentative pattern is: Because something is good or bad (moral value), one should do/support it or refrain from/avoid it (demand).
+      - Often, only a moral value is present but no demand; in this case, it is not a moralization.
+      - If both a demand and a moral value are present but are not in an argumentative relationship with one another, it is not a moralization.
+
+  If all three criteria are fulfilled, a moralization is present.
+
+  A moralization is not present if:
+  1. The text contains neither moral values nor a demand; or
+  2. The text contains one or more moral values but no demand; or
+  3. The text contains a demand but no moral values; or
+  4. The text contains a demand and one or more moral values, but the moral values do not argumentatively support or reinforce the demand (i.e., the moral values are not connected to the demand).
+  </moralization_definition>
+
+  Which change in the translation most plausibly explains the different label? Choose exactly one category:
+  - moral_weakened: the moral expression is weaker or more neutral in the translation
+  - moral_strengthened: the moral expression is stronger or more evaluative in the translation
+  - demand_explicit: the demand is more explicit in the translation (e.g. an added modal verb)
+  - demand_implicit: the demand is more implicit or lost in the translation
+  - modality_changed: modality or speech act changed (statement vs. request, hedging)
+  - translation_error: the translation contains an error (mistranslation, omission, addition, a wrongly translated
+    name or technical term)
+  - no_change: no relevant change is recognisable
+
+  <examples>
+  <example category="moral_weakened">
+  <german>Schuld bei den Trägern der politischen Verantwortung liegt.</german>
+  <translation>incombe aux responsables politiques.</translation>
+  Labels: moralization (German) -> no moralization (French). "Schuld" (guilt, blame) is dropped: the French sentence
+  only says that something falls to the politicians, the moral accusation is gone.
+  </example>
+
+  <example category="moral_strengthened">
+  <german>Arbeitnehmerfreizügigkeit sozial gestalten</german>
+  <translation>Shape the free movement of workers in a socially responsible way</translation>
+  Labels: no moralization (German) -> moralization (English). "sozial" (socially) becomes "in a socially responsible
+  way": the translation adds an explicit moral evaluation ("responsible").
+  </example>
+
+  <example category="demand_explicit">
+  <german>Begriff der nachhaltigen Entwicklung auch in Lehrplänen Berücksichtigung findet. Schülerinnen und Schüler
+  brauchen Freiräume, um experimentieren und herausfinden zu können, welche Auswirkungen das Handeln von heute für
+  morgen hat.</german>
+  <translation>Le concept du développement durable doit également être pris en compte dans les programmes scolaires.
+  Les élèves ont besoin de liberté pour pouvoir expérimenter et découvrir quelles conséquences les actions
+  d’aujourd’hui auront sur demain.</translation>
+  Labels: no moralization (German) -> moralization (French). The German fragment only states that the concept is taken
+  into account ("Berücksichtigung findet"); the translation turns it into an explicit demand ("doit également être pris
+  en compte", must also be taken into account).
+  </example>
+
+  <example category="demand_implicit">
+  <german>Kinder aus armen Familien haben schlechtere Bildungschancen als ihre Mitschüler. Das ist zutiefst ungerecht.
+  Deshalb müssen wir die Lernmittelfreiheit endlich in allen Bundesländern einführen.</german>
+  <translation>Children from poor families have poorer educational opportunities than their classmates. This is deeply
+  unfair. Free learning materials are therefore finally being introduced in all federal states.</translation>
+  Labels: moralization (German) -> no moralization (English). The demand "müssen wir ... einführen" (we must
+  introduce) becomes a description of what is happening ("are being introduced"); the moral value (unfair) no longer
+  supports a demand.
+  </example>
+
+  <example category="modality_changed">
+  <german>[. .. ] Soll Herr Pollmer sein Ei aus der Legebatterie, Fleisch mit Schweinepest, MKS, BSE, mit
+  Medikamentenresten und Antibiotika verseucht essen. Wir ziehen"Bio"vor. Kaum zu glauben, dass Herr Pollmer nur einen
+  trotteligen"Bio"-Freak kennt. Bio-Landwirte suchen sehr intensiv nach raffinierten technischen Lösungen! Da sie
+  nicht mit der Chemiekeule und Kunstdüngern hantieren, benötigen sie intelligente Mechanik und fürs
+  Gegen-den-Strom-Schwimmen: Rückgrat, einen klaren Kopf und geschickte Hände. Für die Maschinenhersteller ist der
+  Biobereich zu klein, um die benötigten Maschinen günstig herstellen zu können. [. .. ]</german>
+  <translation>[. .. ] Should Mr. Pollmer eat his egg from a battery cage, meat contaminated with swine fever,
+  foot-and-mouth disease, BSE, medication residues and antibiotics? We prefer “organic.” It is hard to believe that
+  Mr. Pollmer knows only one dumb “organic” freak. Organic farmers are searching very intensively for sophisticated
+  technical solutions! Since they do not handle chemical weapons and artificial fertilizers, they need intelligent
+  mechanics and, to swim against the current: backbone, a clear head and skillful hands. For machine manufacturers,
+  the organic sector is too small for them to be able to produce the necessary machines cheaply. [. .. ]</translation>
+  Labels: no moralization (German) -> moralization (English). The German sentence is a dismissive statement ("let
+  Mr. Pollmer eat ..."); the translation turns it into a rhetorical question that reads as a demand to reject such food.
+  </example>
+
+  <example category="translation_error">
+  <german>Brüssel/Berlin- Der Europäische Gerichtshof (EuGH) hat die Rechte homosexueller Lebenspartner gestärkt. Die
+  Verweigerung einer Witwerrente für einen hinterbliebenen schwulen oder lesbischen Partner könne eine Benachteiligung
+  wegen seiner sexuellen Ausrichtung sein, entschieden die obersten Richter der Europäischen Union am Dienstag in
+  Luxemburg. "Das Urteil hat Auswirkungen auf sämtliche Arbeitgeber nicht nur in Deutschland, sondern in der gesamten
+  EU", sagt der österreichische Anwalt Helmut Graupner, der den Richterspruch erstritten hat. Bei der
+  Arbeitsgemeinschaft für betriebliche Altersversorgung (aba) hält man es für möglich, dass nun in zahlreichen
+  Versorgungswerken entweder die Beiträge steigen oder die Leistungen sinken werden.</german>
+  <translation>Brussels/Berlin – The European Court of Justice (ECJ) has strengthened the rights of same-sex life
+  partners. Refusing a survivor’s pension to a bereaved gay or lesbian partner could constitute discrimination on the
+  grounds of sexual orientation, the European Union’s highest judges ruled in Luxembourg on Tuesday. “The ruling will
+  affect all employers, not only in Germany but throughout the EU,” says Austrian lawyer Helmut Graupner, who secured
+  the judgment. The German Association for Company Pension Schemes (aba) considers it possible that contributions will
+  now rise or benefits decline in numerous pension schemes.</translation>
+  The name of the organisation "Arbeitsgemeinschaft für betriebliche Altersversorgung (aba)" is translated instead of
+  kept as a proper name. Translation errors are often of this kind (names, technical terms, single words) and need not
+  touch the moral expression or the demand.
+  </example>
+
+  <example category="no_change">
+  <german>Das ist keine polyamore Beziehung, weil es kein echtes Einvernehmen gibt. Punkt.</german>
+  <translation>This is not a polyamorous relationship because there is no genuine consent. Period.</translation>
+  Labels: no moralization (German) -> moralization (English). The translation is faithful; the different label reflects
+  an unstable decision on a borderline passage.
+  </example>
+  </examples>
+
+  <german>
+  {german}
+  </german>
+  <translation>
+  {translation}
+  </translation>

@@ -1,0 +1,32 @@
+\begin{tabular}{lrrrrrr}
+\toprule
+ & paired examples & macro F1 difference (pp) & 95\% CI lower (pp) & 95\% CI upper (pp) & p value & significant (p < 0.05) \\
+model &  &  &  &  &  &  \\
+\midrule
+anthropic-haiku-4-5 & 1734 & -1.5528 & -3.1510 & 0.0328 & 0.0548 & False \\
+cohere-111b-instruct & 1734 & -1.8217 & -3.3504 & -0.3451 & 0.0156 & True \\
+llama-1b-ft-de & 1734 & 0.6669 & -1.3382 & 2.6594 & 0.5130 & False \\
+llama-1b-ft-de+en & 1734 & 5.6394 & 3.0124 & 8.2429 & 0.0000 & True \\
+llama-1b-ft-en & 1734 & 2.9485 & 0.8335 & 5.0325 & 0.0050 & True \\
+llama-1b-ft-en+fr & 1734 & -0.2656 & -2.6461 & 2.1247 & 0.8426 & False \\
+llama-1b-ft-multi & 1734 & -1.4202 & -3.6434 & 0.8139 & 0.2044 & False \\
+llama-70b-instruct & 1734 & -2.1970 & -3.7646 & -0.6242 & 0.0074 & True \\
+llama-8b-ft-de & 1734 & 4.0928 & 2.1195 & 6.0635 & 0.0000 & True \\
+llama-8b-ft-de+en & 1734 & 2.4047 & -0.1067 & 4.8390 & 0.0618 & False \\
+llama-8b-ft-en & 1734 & 1.8592 & 0.0487 & 3.6292 & 0.0442 & True \\
+llama-8b-ft-en+fr & 1734 & 4.2279 & 2.5822 & 5.8634 & 0.0000 & True \\
+llama-8b-ft-multi & 1734 & 4.5155 & 1.9146 & 7.0526 & 0.0000 & True \\
+mmbert-ft-de & 1734 & 1.9439 & -0.2836 & 4.1794 & 0.0884 & False \\
+mmbert-ft-de+en & 1734 & 5.4203 & 2.7707 & 8.0250 & 0.0000 & True \\
+mmbert-ft-en & 1734 & 1.3509 & -0.6786 & 3.4591 & 0.1938 & False \\
+mmbert-ft-en+fr & 1734 & -0.2406 & -2.2652 & 1.7866 & 0.8082 & False \\
+mmbert-ft-multi & 1734 & 10.8154 & 7.8809 & 13.7597 & 0.0000 & True \\
+qwen-14b-instruct & 1734 & -0.5649 & -2.5224 & 1.4212 & 0.5816 & False \\
+typesafe-ai-jev & 1734 & -0.7587 & -2.2432 & 0.7321 & 0.3120 & False \\
+xlm-roberta-ft-de & 1734 & -9.9765 & -12.4552 & -7.5229 & 0.0000 & True \\
+xlm-roberta-ft-de+en & 1734 & 2.0233 & -0.6175 & 4.6807 & 0.1350 & False \\
+xlm-roberta-ft-en & 1734 & -0.7770 & -3.0223 & 1.5583 & 0.5032 & False \\
+xlm-roberta-ft-en+fr & 1734 & -0.1038 & -2.3063 & 2.1172 & 0.9382 & False \\
+xlm-roberta-ft-multi & 1734 & 8.9802 & 6.1070 & 11.8845 & 0.0000 & True \\
+\bottomrule
+\end{tabular}
